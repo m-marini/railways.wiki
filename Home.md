@@ -2,6 +2,6 @@
 
 To run **Railways** you need the Java 1.7 runtime environment installed.
 
-The application installable file are available in [Downloads](Downloads)
+The application installable file are available in [[Downloads|Downloads]]
 
 ![Railways application sample image](https://raw.github.com/m-marini/railways/master/Railways/img/railways-sample.png)
