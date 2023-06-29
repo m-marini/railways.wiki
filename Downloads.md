@@ -1,6 +1,6 @@
 ### Install Railways application
 
-The latest available release is `railways-1.2.12`
+The latest available release is `railways-2.0.0`
 
 To install the application:
 
@@ -11,12 +11,13 @@ To install the application:
 
 **NOTES**
 
-To run the application you need the Java Runtime Environment 1.7 installed.
-
-You can install it from http://www.oracle.com/technetwork/java/javase/downloads/jre7-downloads-1880261.html
+To run the application you need the Java Runtime Environment 11 installed.
 
 ### Downloads
 
-* [`railways-1.2.12-bin.tar.gz`](https://raw.github.com/m-marini/railways/master/Railways/downloads/railways-1.2.12-bin.tar.gz)
-* [`railways-1.2.12-bin.zip`](https://raw.github.com/m-marini/railways/master/Railways/downloads/railways-1.2.12-bin.zip)
+* [`railways-2.0.0-bin.tar.gz`](https://github.com/m-marini/railways/releases/download/v2.0.0/railways-2.0.0-bin.tar.gz)
+* [`railways-2.0.0-bin.zip`](https://github.com/m-marini/railways/releases/download/v2.0.0/railways-2.0.0-bin.zip)
 
+### Previous releases downloads
+
+* [`railways-1.2.11.zip`](https://github.com/m-marini/railways/raw/railways-1.2.11/Railways/railways-1.2.11.zip)
